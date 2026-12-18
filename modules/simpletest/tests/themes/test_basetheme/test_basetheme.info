@@ -6,6 +6,6 @@ hidden = TRUE
 settings[basetheme_only] = base theme value
 settings[subtheme_override] = base theme value
 
-version = 7.109
+version = 7.110
 project = drupal
-datestamp = 1795026697
+datestamp = 1797359460

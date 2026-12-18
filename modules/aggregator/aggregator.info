@@ -7,6 +7,6 @@ files[] = aggregator.test
 configure = admin/config/services/aggregator/settings
 stylesheets[all][] = aggregator.css
 
-version = 7.109
+version = 7.110
 project = drupal
-datestamp = 1795026697
+datestamp = 1797359460

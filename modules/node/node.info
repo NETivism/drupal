@@ -9,6 +9,6 @@ required = TRUE
 configure = admin/structure/types
 stylesheets[all][] = node.css
 
-version = 7.109
+version = 7.110
 project = drupal
-datestamp = 1795026697
+datestamp = 1797359460

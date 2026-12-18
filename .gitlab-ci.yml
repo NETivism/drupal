@@ -231,6 +231,9 @@ stages:
   variables:
     _TARGET_PHP: "5.6"
     _TARGET_DB: "mysql-5.5"
+  rules:
+    - <<: *run-on-commit
+    - <<: *run-on-mr
 'PHP 7.2 MySQL 5.7':
   <<: *default-stage
   variables:
@@ -241,6 +244,9 @@ stages:
   variables:
     _TARGET_PHP: "7.4-ubuntu"
     _TARGET_DB: "mysql-5.7"
+  rules:
+    - <<: *run-on-commit
+    - <<: *run-on-mr
 'PHP 7.4 PostgreSQL 9.5':
   <<: *default-stage
   variables:
@@ -261,6 +267,9 @@ stages:
   variables:
    _TARGET_PHP: "8.1-ubuntu"
    _TARGET_DB: "mariadb-10.3.22"
+  rules:
+    - <<: *run-on-commit
+    - <<: *run-on-mr
 'PHP 8.1 PostgreSQL 14.1':
   <<: *default-stage
   variables:
@@ -271,6 +280,9 @@ stages:
   variables:
     _TARGET_PHP: "8.2"
     _TARGET_DB: "mysql-5.7"
+  rules:
+    - <<: *run-on-commit
+    - <<: *run-on-mr
 'PHP 8.3 MySQL 8':
   <<: *default-stage
   variables:
@@ -310,3 +322,15 @@ stages:
     _TARGET_PHP: "8.4-ubuntu"
     _TARGET_DB: "mysql-5.7"
     PHP_INI_SCAN_DIR: "/var/www/html/subdirectory/.gitlab-ci"
+  rules:
+    - <<: *run-on-commit
+    - <<: *run-on-mr
+'PHP 8.5 MySQL 5.7':
+  <<: *default-stage
+  variables:
+    _TARGET_PHP: "8.5-ubuntu"
+    _TARGET_DB: "mysql-5.7"
+    PHP_INI_SCAN_DIR: "/var/www/html/subdirectory/.gitlab-ci"
+  rules:
+    - <<: *run-on-commit
+    - <<: *run-on-mr
